@@ -1,5 +1,30 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Pasteles | Maison Miel</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/styles.css"></head><body>
-<div class="announcement">Hecho a mano, con ingredientes reales <span>·</span> Pedidos con 48 horas</div><header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">m.</span><span>maison <i>miel</i><small>PASTELERÍA ARTESANAL</small></span></a><button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button><nav class="nav"><a href="catalogo.html">Pasteles</a><a href="personalizados.html">Personaliza</a><a href="nosotros.html">Nuestra historia</a><a class="nav-cta" href="pedido.html">Hacer un pedido ↗</a></nav></header>
-<main><section class="page-hero"><p class="eyebrow">HECHOS PARA COMPARTIR</p><h1>Una colección<br><em>para cada antojo.</em></h1><p>Recetas artesanales, ingredientes seleccionados y sabores que hacen especial cualquier momento.</p></section><section class="section collection"><div class="filters" role="group" aria-label="Filtrar pasteles"><button class="filter active" data-filter="todos">Todos</button><button class="filter" data-filter="clasicos">Clásicos</button><button class="filter" data-filter="frutales">Frutales</button><button class="filter" data-filter="especiales">Especiales</button></div><div class="product-grid" id="product-grid"></div><p class="collection-footnote">Todos nuestros pasteles se preparan bajo pedido. Los precios pueden variar según tamaño y decoración.</p></section></main>
-<footer class="footer"><a class="brand brand-footer" href="index.html"><span class="brand-mark">m.</span><span>maison <i>miel</i><small>PASTELERÍA ARTESANAL</small></span></a><p>Un poquito de dulzura<br>para todos tus días.</p><div class="footer-contact"><span>MONTERREY, NUEVO LEÓN</span><a href="pedido.html">Haz tu pedido ↗</a></div><div class="footer-bottom"><span>© 2026 Maison Miel. Sitio de demostración.</span><span>Concepto digital por <b>GMZ</b></span></div></footer><script src="js/config.js"></script><script src="js/app.js"></script></body></html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf6ee">
+  <meta name="description" content="Catálogo de pasteles artesanales.">
+  <title>Pasteles | Maison Miel</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="catalog">
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header data-header></header>
+  <main id="contenido" class="wrap page">
+    <h1>Una colección para cada antojo</h1>
+    <p class="muted">Todos se preparan bajo pedido. El precio puede variar según tamaño y decoración.</p>
+    <div class="filters" role="group" aria-label="Filtrar pasteles">
+      <button class="filter is-active" type="button" data-filter="todos" aria-pressed="true">Todos</button>
+      <button class="filter" type="button" data-filter="clasicos" aria-pressed="false">Clásicos</button>
+      <button class="filter" type="button" data-filter="frutales" aria-pressed="false">Frutales</button>
+      <button class="filter" type="button" data-filter="especiales" aria-pressed="false">Especiales</button>
+    </div>
+    <div class="product-grid" id="product-grid" aria-live="polite"></div>
+  </main>
+  <footer data-footer></footer>
+  <noscript><p class="wrap">Esta página necesita JavaScript para mostrar el catálogo y enviar pedidos.</p></noscript>
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
